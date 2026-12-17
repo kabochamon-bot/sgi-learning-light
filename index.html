@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ja" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SGI Learning Light | 学びの光</title>
+<meta name="description" content="SGI Learning Light — Sopheakmongkol Global Institute students' place of learning. LLVB: Learning Light: Value Blossoming Education.">
+<meta name="theme-color" content="#16294d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SGI">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<style>
+:root{--navy:#16294d;--navy2:#213a68;--gold:#c9a227;--gold2:#e8c766;--ivory:#fbf7ec;--ink:#24304a;--muted:#6b7280;--card:#fffdf7;--line:#e7dcc0}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--ivory);color:var(--ink)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 40px}
+header{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;margin:0 -16px;padding:26px 20px 28px;border-bottom:4px solid var(--gold);text-align:center}
+.logo{width:92px;height:92px;object-fit:cover;border-radius:50%;border:3px solid var(--gold2);background:#fff}
+.school{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:#dbe4f5;margin-top:10px}
+h1{margin:6px 0 2px;font-size:2rem;line-height:1.15}
+.light{color:var(--gold2);font-weight:700;font-size:1.15rem}
+.llvb{margin-top:8px;font-size:.78rem;letter-spacing:.04em;color:#dbe4f5;line-height:1.6}
+.motto{margin:12px auto 0;font-weight:800;letter-spacing:.08em;color:var(--gold2)}
+.catch{margin:8px auto 0;max-width:36em;line-height:1.8;color:#f3ecd7;font-size:.95rem}
+.langs{display:flex;gap:8px;justify-content:center;margin:18px 0 4px;flex-wrap:wrap}
+.langs button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font-size:.95rem;cursor:pointer}
+.langs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.welcome{text-align:center;margin:20px 0 6px;font-size:1.05rem;line-height:1.7}
+section{margin-top:26px}section>h2{font-size:1.15rem;border-left:5px solid var(--gold);padding-left:10px}
+.room{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:12px 0}
+.room.soon{border-style:dashed;opacity:.92}
+.room h3{margin:0 0 2px;font-size:1.12rem}.room .en{font-size:.72rem;letter-spacing:.14em;color:var(--gold);font-weight:800}
+.room p{margin:6px 0 0;color:var(--muted);line-height:1.6;font-size:.94rem}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.links a{text-decoration:none;background:var(--navy);color:#fff;border-radius:999px;padding:10px 14px;font-weight:700;font-size:.92rem}
+.links a.alt{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+.badge{display:inline-block;background:var(--gold);color:#231a00;font-weight:700;border-radius:999px;padding:2px 10px;font-size:.76rem;margin-left:6px;vertical-align:middle}
+.badge.soonb{background:#e9e2cf;color:#6b5a1e}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center;line-height:1.6}
+.step b{display:block;color:var(--navy);font-size:1.05rem}.step span{font-size:.9rem;color:var(--muted)}
+.note{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;line-height:1.75}
+footer{text-align:center;color:var(--muted);font-size:.88rem;margin-top:30px;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <img class="logo" src="data:image/jpeg;base64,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" alt="SGI">
+  <div class="school">Sopheakmongkol Global Institute</div>
+  <h1>SGI Learning Light</h1>
+  <div class="light" data-t="light">学びの光</div>
+  <div class="llvb">LLVB · Learning Light: Value Blossoming Education<br><span data-t="lvb">LVB — 現実の授業の中で、理想へ一歩ずつ</span></div>
+  <div class="motto">Blossom — Create — Illuminate</div>
+  <p class="catch" data-t="catch">一人ひとりの可能性を開花させ、自ら価値を創造できる人間を育てる。</p>
+</header>
+
+<nav class="langs" aria-label="Language">
+  <button data-lang="km">ខ្មែរ</button><button data-lang="en">English</button><button data-lang="ja" class="on">日本語</button><button data-lang="zh">中文</button>
+</nav>
+
+<p class="welcome" data-t="welcome">おかえりなさい、SGIのみなさん！<br>今日も一緒に、新しいことを学ぼう。</p>
+
+<section>
+<h2 data-t="roomsTitle">7つの学びの部屋</h2>
+
+<div class="room">
+  <div class="en">1 · NUMBER LAB</div>
+  <h3><span data-t="r1">数の部屋</span><span class="badge" data-t="open">開室中</span></h3>
+  <p data-t="r1sub">そろばん・さんすう。かずが ともだちになる。</p>
+  <div class="links">
+    <a data-link="https://kabochamon.com/games/soroban.html" data-t="soroban">そろばん</a>
+    <a class="alt" data-link="https://kabochamon.com/games/counting.html" data-t="counting">かずかぞえ</a>
+    <a class="alt" data-link="https://kabochamon.com/games/ju-no-nakama.html" data-t="ju">5と10のなかま</a>
+    <a class="alt" data-link="https://kabochamon.com/games/number-cards.html" data-t="numcards">かずカード</a>
+    <a class="alt" data-link="https://kabochamon.com/games/face-masu.html" data-t="facemasu">えマス</a>
+    <a class="alt" data-link="https://kabochamon.com/games/hyaku-masu.html" data-t="hyaku">ひゃくマス</a>
+  </div>
+</div>
+
+<div class="room">
+  <div class="en">2 · LANGUAGE LAB</div>
+  <h3><span data-t="r2">ことばの部屋</span><span class="badge" data-t="open">開室中</span></h3>
+  <p data-t="r2sub">単語カードで、世界とつながろう。</p>
+  <div class="links"><a data-link="https://kabochamon.com/games/word-cards.html" data-t="words">単語カード</a></div>
+</div>
+
+<div class="room">
+  <div class="en">3 · MEMORY LAB</div>
+  <h3><span data-t="r3">記憶の部屋</span><span class="badge" data-t="open">開室中</span></h3>
+  <p data-t="r3sub">記憶絵カードで、思い出す力を育てよう。</p>
+  <div class="links"><a data-link="https://kabochamon.com/games/memory-cards.html" data-t="memory">記憶絵カード</a></div>
+</div>
+
+<div class="room soon"><div class="en">4 · DISCOVERY LAB</div><h3><span data-t="r4">発見の部屋</span><span class="badge soonb" data-t="soon">準備中</span></h3><p data-t="r4sub">推理して、発見しよう。</p></div>
+<div class="room soon"><div class="en">5 · PHILOSOPHY SPACE</div><h3><span data-t="r5">心の部屋</span><span class="badge soonb" data-t="soon">準備中</span></h3><p data-t="r5sub">対話して、友情と平和を考えよう。</p></div>
+<div class="room soon"><div class="en">6 · CREATION STUDIO</div><h3><span data-t="r6">創造の部屋</span><span class="badge soonb" data-t="soon">準備中</span></h3><p data-t="r6sub">歌・絵・物語を作ろう。</p></div>
+<div class="room soon"><div class="en">7 · MISSION WORLD</div><h3><span data-t="r7">未来の部屋</span><span class="badge soonb" data-t="soon">準備中</span></h3><p data-t="r7sub">地域と世界のために、できることから。</p></div>
+</section>
+
+<section>
+  <h2 data-t="flowTitle">SGIの学び方</h2>
+  <div class="steps">
+    <div class="step"><b>Blossom</b><span data-t="step1">先生が模範を示す</span></div>
+    <div class="step"><b>Create</b><span data-t="step2">一緒に作る</span></div>
+    <div class="step"><b>Illuminate</b><span data-t="step3">自分で作り、誰かの役に立てる</span></div>
+  </div>
+</section>
+
+<section>
+  <h2 data-t="promiseTitle">SGIの約束</h2>
+  <div class="note" data-t="promise">比べるのは、友達とではありません。昨日の自分です。小さな一歩を、毎日積み重ねよう。</div>
+</section>
+
+<footer>
+  <div>SGI Learning Light · LLVB / LVB</div>
+  <div data-t="foot">一人ひとりの心に、学びの光を。</div>
+</footer>
+</div>
+<script>
+const T={
+ja:{light:"学びの光",lvb:"LVB — 現実の授業の中で、理想へ一歩ずつ",catch:"一人ひとりの可能性を開花させ、自ら価値を創造できる人間を育てる。",welcome:"おかえりなさい、SGIのみなさん！<br>今日も一緒に、新しいことを学ぼう。",roomsTitle:"7つの学びの部屋",open:"開室中",soon:"準備中",r1:"数の部屋",r1sub:"そろばん・さんすう。かずが ともだちになる。",soroban:"そろばん",counting:"かずかぞえ",ju:"5と10のなかま",numcards:"かずカード",facemasu:"えマス",hyaku:"ひゃくマス",r2:"ことばの部屋",r2sub:"単語カードで、世界とつながろう。",words:"単語カード",r3:"記憶の部屋",r3sub:"記憶絵カードで、思い出す力を育てよう。",memory:"記憶絵カード",r4:"発見の部屋",r4sub:"推理して、発見しよう。",r5:"心の部屋",r5sub:"対話して、友情と平和を考えよう。",r6:"創造の部屋",r6sub:"歌・絵・物語を作ろう。",r7:"未来の部屋",r7sub:"地域と世界のために、できることから。",flowTitle:"SGIの学び方",step1:"先生が模範を示す",step2:"一緒に作る",step3:"自分で作り、誰かの役に立てる",promiseTitle:"SGIの約束",promise:"比べるのは、友達とではありません。昨日の自分です。小さな一歩を、毎日積み重ねよう。",foot:"一人ひとりの心に、学びの光を。"},
+en:{light:"The Light of Learning",lvb:"LVB — step by step toward the ideal, in real lessons",catch:"Helping every child's potential blossom, growing Value Creators.",welcome:"Welcome back, SGI students!<br>Let's learn something new together today.",roomsTitle:"Seven Rooms of Learning",open:"Open",soon:"Coming soon",r1:"Number Room",r1sub:"Soroban and maths. Numbers become your friends.",soroban:"Soroban",counting:"Counting",ju:"Friends of 5 and 10",numcards:"Number Cards",facemasu:"Picture Grid",hyaku:"100 Grid",r2:"Language Room",r2sub:"Word cards to connect with the world.",words:"Word Cards",r3:"Memory Room",r3sub:"Memory picture cards to grow your recall.",memory:"Memory Picture Cards",r4:"Discovery Room",r4sub:"Reason and discover.",r5:"Heart Room",r5sub:"Dialogue, friendship and peace.",r6:"Creation Room",r6sub:"Make songs, pictures and stories.",r7:"Future Room",r7sub:"For our community and the world, starting small.",flowTitle:"How We Learn at SGI",step1:"The teacher shows a model",step2:"We make it together",step3:"I make it myself, for someone else",promiseTitle:"The SGI Promise",promise:"We do not compare ourselves with friends. We compare with who we were yesterday. Take one small step every day.",foot:"The light of learning in every heart."},
+km:{light:"ពន្លឺនៃការសិក្សា",lvb:"LVB — បោះជំហានម្តងមួយៗឆ្ពោះទៅរកឧត្តមគតិ ក្នុងមេរៀនពិត",catch:"ជួយឱ្យសក្តានុពលរបស់កុមារម្នាក់ៗរីកចម្រើន និងក្លាយជាអ្នកបង្កើតតម្លៃ។",welcome:"សូមស្វាគមន៍ប្អូនៗសិស្ស SGI!<br>ថ្ងៃនេះ តោះរៀនអ្វីថ្មីជាមួយគ្នា!",roomsTitle:"បន្ទប់សិក្សាទាំង ៧",open:"បើកហើយ",soon:"កំពុងរៀបចំ",r1:"បន្ទប់លេខ",r1sub:"សូរ៉ូបាន និងគណិតវិទ្យា។ លេខក្លាយជាមិត្តរបស់អ្នក។",soroban:"សូរ៉ូបាន",counting:"រាប់លេខ",ju:"មិត្តរបស់ ៥ និង ១០",numcards:"កាតលេខ",facemasu:"ក្រឡារូបភាព",hyaku:"ក្រឡា ១០០",r2:"បន្ទប់ភាសា",r2sub:"កាតពាក្យ ដើម្បីភ្ជាប់ជាមួយពិភពលោក។",words:"កាតពាក្យ",r3:"បន្ទប់ការចងចាំ",r3sub:"កាតរូបភាពសម្រាប់ហ្វឹកហាត់ការចងចាំ។",memory:"កាតរូបភាពចងចាំ",r4:"បន្ទប់ការរកឃើញ",r4sub:"គិតហេតុផល និងរកឃើញ។",r5:"បន្ទប់បេះដូង",r5sub:"ការសន្ទនា មិត្តភាព និងសន្តិភាព។",r6:"បន្ទប់បង្កើត",r6sub:"បង្កើតចម្រៀង រូបភាព និងរឿង។",r7:"បន្ទប់អនាគត",r7sub:"សម្រាប់សហគមន៍ និងពិភពលោក ចាប់ផ្តើមពីតូច។",flowTitle:"របៀបរៀននៅ SGI",step1:"គ្រូធ្វើឱ្យមើលជាគំរូ",step2:"យើងធ្វើជាមួយគ្នា",step3:"ខ្ញុំធ្វើដោយខ្លួនឯង ដើម្បីអ្នកដទៃ",promiseTitle:"ការសន្យារបស់ SGI",promise:"យើងមិនប្រៀបធៀបខ្លួនឯងជាមួយមិត្តភក្តិទេ តែប្រៀបធៀបជាមួយខ្លួនឯងកាលពីម្សិលមិញ។ បោះជំហានតូចមួយរៀងរាល់ថ្ងៃ។",foot:"សូមឱ្យពន្លឺនៃការសិក្សាបំភ្លឺដួងចិត្តម្នាក់ៗ។"},
+zh:{light:"学习之光",lvb:"LVB — 在真实的课堂中，一步步走向理想",catch:"让每个孩子的潜能绽放，成长为价值创造者。",welcome:"SGI的同学们，欢迎回来！<br>今天也让我们一起学习新知识吧！",roomsTitle:"七个学习房间",open:"已开放",soon:"筹备中",r1:"数字房间",r1sub:"珠算和数学。让数字成为你的好朋友。",soroban:"珠算",counting:"数数",ju:"5和10的朋友",numcards:"数字卡",facemasu:"图画格",hyaku:"百格计算",r2:"语言房间",r2sub:"用单词卡与世界相连。",words:"单词卡",r3:"记忆房间",r3sub:"用图像记忆卡提升记忆力。",memory:"图像记忆卡",r4:"发现房间",r4sub:"推理与发现。",r5:"心灵房间",r5sub:"对话、友谊与和平。",r6:"创造房间",r6sub:"创作歌曲、图画和故事。",r7:"未来房间",r7sub:"为社区和世界，从小事做起。",flowTitle:"SGI 的学习方式",step1:"老师示范",step2:"一起动手做",step3:"自己动手做，为他人所用",promiseTitle:"SGI 的约定",promise:"我们不和同学比，而是和昨天的自己比。每天迈出一小步。",foot:"让学习之光照亮每一颗心。"}
+};
+function setLang(l){
+  document.documentElement.lang=l;
+  document.querySelectorAll("[data-t]").forEach(el=>{const v=T[l][el.dataset.t];if(v)el.innerHTML=v;});
+  document.querySelectorAll(".langs button").forEach(b=>b.classList.toggle("on",b.dataset.lang===l));
+  document.querySelectorAll("[data-link]").forEach(a=>{a.href=a.dataset.link+"?lang="+l;});
+  try{localStorage.setItem("sgi_lang",l)}catch(e){}
+}
+document.querySelectorAll(".langs button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+let saved="km";try{saved=localStorage.getItem("sgi_lang")||"km"}catch(e){}
+setLang(T[saved]?saved:"km");
+</script>
+</body>
+</html>
